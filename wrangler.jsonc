@@ -1,0 +1,20 @@
+{
+	"name": "feedback-triage",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-07-18",
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "feedback_db",
+			"database_id": "21dda316-d91f-4a88-af17-de46830ecc0c"
+}
+],
+	
+"ai": {
+"binding": "AI"
+}
+
+}
